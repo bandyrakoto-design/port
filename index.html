@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Yaru_janeka : porte-clés inspirés des anime de romance. L'univers manga à portée de main.">
+  <title>Yaru_janeka — L'univers manga à portée de main</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <div class="intro" id="intro" aria-label="Introduction Yaru_janeka">
+    <div class="intro-mark" aria-hidden="true">ヤル</div>
+    <p class="intro-name">Yaru_janeka</p>
+    <p class="intro-japanese glitch" data-text="何てことだ">何てことだ</p>
+    <span class="intro-line"></span>
+    <button class="intro-skip" id="skip-intro" type="button">Passer l'introduction</button>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Yaru_janeka, accueil">
+      <span class="brand-symbol" aria-hidden="true">ヤ</span>
+      <span class="brand-name">Yaru_<b>janeka</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#nouveautes">Nouveautés</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-watch" id="accueil" data-section="Accueil">
+      <div class="hero-art" role="img" aria-label="Illustration originale d'un personnage d'anime sur un toit japonais sous une lune rouge"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow"><span></span> BOUTIQUE DE PORTE-CLÉS ANIME</p>
+        <h1>L'univers manga<br><em>à portée de main.</em></h1>
+        <p class="hero-copy">Tes univers préférés, tes personnages favoris, toujours avec toi.</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#catalogue">Explorer le catalogue <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#nouveautes">Voir les nouveautés</a>
+        </div>
+        <p class="hero-location">AFobe <span>·</span> MADAGASCAR</p>
+      </div>
+      <div class="hero-vertical" aria-hidden="true">LOVE YOUR ANIME WORLD — 何てことだ</div>
+      <a class="scroll-cue" href="#nouveautes"><span></span> DÉFILER</a>
+    </section>
+
+    <section class="intro-strip" aria-label="Signature de la boutique">
+      <span>YARU_JANEKA</span><i>✳</i><span>ANIME ROMANCE</span><i>✳</i><span>PORTE-CLÉS</span><i>✳</i><span>YARU_JANEKA</span>
+    </section>
+
+    <section class="section section-watch" id="nouveautes" data-section="Nouveautés">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> À DÉCOUVRIR</p><h2>Les <em>nouveautés</em></h2></div>
+          <span class="heading-index">01 / 03</span>
+        </div>
+        <p class="section-lead">Un aperçu des dernières pièces à retrouver dans notre univers.</p>
+        <div class="product-grid product-grid-featured" id="new-products" aria-live="polite"></div>
+        <div class="center-action"><a class="button button-outline" href="#catalogue">Voir tout le catalogue <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </section>
+
+    <section class="section catalogue-section section-watch" id="catalogue" data-section="Catalogue">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> TROUVE TON UNIVERS</p><h2>Le <em>catalogue</em></h2></div>
+          <span class="heading-index">02 / 03</span>
+        </div>
+        <p class="section-lead">Explore les porte-clés inspirés des anime de romance.</p>
+        <div class="category-list" id="category-filters" aria-label="Filtrer par anime"></div>
+        <div class="product-grid" id="catalogue-products" aria-live="polite"></div>
+        <p class="catalogue-note">Les photos et les prix définitifs seront ajoutés au fur et à mesure.</p>
+      </div>
+    </section>
+
+    <section class="hours-section section-watch" id="horaires" data-section="Horaires">
+      <div class="hours-art" aria-hidden="true"><span>夜</span></div>
+      <div class="container hours-inner">
+        <div><p class="eyebrow"><span></span> PASSE NOUS VOIR</p><h2>On t'attend<br><em>à Afobe.</em></h2><p class="hours-copy">Pour toute question sur un produit ou une commande, écris-nous sur Facebook.</p></div>
+        <div class="hours-card">
+          <p class="hours-title">HORAIRES</p>
+          <div class="hours-row"><span>Lundi – Samedi</span><b>08:00 – 17:00</b></div>
+          <div class="hours-row closed"><span>Dimanche</span><b>Fermé</b></div>
+          <p class="hours-place"><span aria-hidden="true">⌖</span> Afobe, Madagascar</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-watch" id="contact" data-section="Contact">
+      <div class="container contact-inner">
+        <p class="eyebrow"><span></span> UNE QUESTION ?</p>
+        <h2>Ton prochain coup<br><em>de cœur est ici.</em></h2>
+        <p>Découvre les produits et contacte-nous directement sur notre page Facebook pour commander.</p>
+        <a class="button button-red" href="https://www.facebook.com/profile.php?id=61578202302081" target="_blank" rel="noopener noreferrer">Retrouver Yaru_janeka sur Facebook <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#accueil"><span class="brand-symbol" aria-hidden="true">ヤ</span><span class="brand-name">Yaru_<b>janeka</b></span></a>
+      <p>L'univers manga à portée de main.</p>
+      <div class="footer-hours"><b>HORAIRES</b><span>Lun. – Sam. · 08:00–17:00</span><span>Dimanche · Fermé</span></div>
+      <a class="footer-facebook" href="https://www.facebook.com/profile.php?id=61578202302081" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Yaru_janeka</span><span>FAIT AVEC PASSION POUR LES FANS D'ANIME</span><a href="#accueil">RETOUR À L'ACCUEIL ↑</a></div>
+  </footer>
+
+  <a class="floating-facebook" href="https://www.facebook.com/profile.php?id=61578202302081" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la page Facebook de Yaru_janeka">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.5 1.6-1.5h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4Z"/></svg>
+  </a>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Retour en haut">↑</button>
+
+  <div class="section-transition" id="section-transition" aria-hidden="true"><span class="transition-kanji glitch" data-text="何てことだ">何てことだ</span></div>
+
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Fermer la fiche produit">×</button>
+    <div class="dialog-image" id="dialog-image"><span class="photo-placeholder">PHOTO À AJOUTER</span></div>
+    <div class="dialog-content"><p class="eyebrow"><span></span> FICHE PRODUIT</p><p class="dialog-category" id="dialog-category"></p><h2 id="dialog-title"></h2><p class="dialog-price" id="dialog-price"></p><a class="button button-red dialog-order" href="https://www.facebook.com/profile.php?id=61578202302081" target="_blank" rel="noopener noreferrer">Commander sur Facebook ↗</a></div>
+  </dialog>
+</body>
+</html>
